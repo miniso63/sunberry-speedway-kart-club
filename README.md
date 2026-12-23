@@ -50,3 +50,5 @@ rubber-banding keep the pack close.
   `main.ts` hands the dossier in through its `buildDossier`
   (`MAKEFUN_OUTPUT_DIR=out node main.ts`).
 - Still to do before submitting: attach the AI transcript bundle.
+
+[![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600) [![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/miniso63/sunberry-speedway-kart-club/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600) [![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/miniso63/sunberry-speedway-kart-club/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
