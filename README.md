@@ -1,4 +1,4 @@
-# Sunberry Speedway — Kart Club
+# Sunberry Speedway
 
 An original, fully offline kart racer built for the make.fun bounty
 "Make the best kart racer game". Everything — art, names, sounds, code —
