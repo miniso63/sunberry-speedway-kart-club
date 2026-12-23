@@ -46,6 +46,7 @@ rubber-banding keep the pack close.
 - Screenshots in `screenshots/` are real renders of this game's own canvas
   code (menu, starting grid, mid-race, results), 1280×720.
 - `.makefun/owner.json` names the entrant's payout wallet.
-- Still to do before submitting: copy `vendor/makefun-game.ts` from the
-  bounty kit unchanged and switch `main.ts` to its `buildDossier`, publish
-  this repository publicly on GitHub, and attach the AI transcript bundle.
+- `vendor/makefun-game.ts` is copied unchanged from the bounty kit and
+  `main.ts` hands the dossier in through its `buildDossier`
+  (`MAKEFUN_OUTPUT_DIR=out node main.ts`).
+- Still to do before submitting: attach the AI transcript bundle.
