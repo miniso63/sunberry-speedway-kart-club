@@ -1,0 +1,51 @@
+# Sunberry Speedway — Kart Club
+
+An original, fully offline kart racer built for the make.fun bounty
+"Make the best kart racer game". Everything — art, names, sounds, code —
+is original and drawn/generated in code; there are no external assets and
+no network requests.
+
+## Play
+
+Open `game/index.html` in a desktop browser (Chrome recommended). It runs
+from static files, offline.
+
+- **Drive:** W A S D or arrow keys
+- **Use item:** Space
+- **Drift:** Shift + steer (gives a small boost)
+- **Mouse:** click menu buttons and kart colours; hold to accelerate
+- **Restart:** R · **Mute:** M
+
+## The race
+
+8 karts (you + 7 AI rivals) on a sunny spline circuit with a pond,
+grandstand, hot-air balloons and a start arch. 3 laps, live standings,
+minimap, lap/position/time/speed HUD, countdown start lights and a
+results podium.
+
+Item boxes (★) grant one of:
+
+- 🍓 **Turbo Berry** — a burst of speed
+- 🫧 **Bubble Shield** — blocks jam blobs
+- 🍇 **Jam Blob** — drop a sticky trap behind you
+- ☄️ **Comet Star** — rare: speed + invincibility
+
+Boost pads, off-road slowdown, kart-to-kart bumps and gentle
+rubber-banding keep the pack close.
+
+## Entry layout
+
+- `main.ts` — Node 22 entrypoint; copies the game + screenshots to `out/`
+  and writes `out/dossier.json`
+- `game/index.html` — the complete game (single static file)
+- `screenshots/` — real renders of the game (menu, grid, race, results)
+- `LICENSE` — MIT
+
+## Submission status
+
+- Screenshots in `screenshots/` are real renders of this game's own canvas
+  code (menu, starting grid, mid-race, results), 1280×720.
+- `.makefun/owner.json` names the entrant's payout wallet.
+- Still to do before submitting: copy `vendor/makefun-game.ts` from the
+  bounty kit unchanged and switch `main.ts` to its `buildDossier`, publish
+  this repository publicly on GitHub, and attach the AI transcript bundle.
