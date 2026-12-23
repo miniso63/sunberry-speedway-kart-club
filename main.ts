@@ -1,4 +1,4 @@
-// Sunberry Speedway — Kart Club: entrypoint for the make.fun kart racer bounty (Node 22).
+// Sunberry Speedway: entrypoint for the make.fun kart racer bounty (Node 22).
 // Copies game/ and screenshots/ beside this file to the output directory and writes
 // dossier.json with the vendored make.fun library (vendor/makefun-game.ts, copied unchanged
 // from the bounty kit). Local run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
